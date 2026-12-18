@@ -1,0 +1,11 @@
+{
+  "note": "Hand-curated real city names and approximate rounded city-center coordinates, latitude/longitude in degrees. Illustrative geography, not survey or road-network data. Regions are sampling groups.",
+  "regions": [
+    [["London, UK",51.51,-0.13],["Paris, France",48.86,2.35],["Berlin, Germany",52.52,13.41],["Rome, Italy",41.90,12.50],["Madrid, Spain",40.42,-3.70],["Lisbon, Portugal",38.72,-9.14],["Amsterdam, Netherlands",52.37,4.90],["Vienna, Austria",48.21,16.37],["Prague, Czechia",50.08,14.44],["Warsaw, Poland",52.23,21.01]],
+    [["Hanoi, Vietnam",21.03,105.85],["Ho Chi Minh City, Vietnam",10.78,106.70],["Bangkok, Thailand",13.76,100.50],["Singapore, Singapore",1.35,103.82],["Kuala Lumpur, Malaysia",3.14,101.69],["Jakarta, Indonesia",-6.21,106.85],["Manila, Philippines",14.60,120.98],["Tokyo, Japan",35.68,139.69],["Seoul, South Korea",37.57,126.98],["Beijing, China",39.90,116.41]],
+    [["New York, USA",40.71,-74.01],["Boston, USA",42.36,-71.06],["Washington DC, USA",38.91,-77.04],["Chicago, USA",41.88,-87.63],["Los Angeles, USA",34.05,-118.24],["San Francisco, USA",37.77,-122.42],["Toronto, Canada",43.65,-79.38],["Vancouver, Canada",49.28,-123.12],["Mexico City, Mexico",19.43,-99.13],["Havana, Cuba",23.11,-82.37]],
+    [["Cairo, Egypt",30.04,31.24],["Casablanca, Morocco",33.57,-7.59],["Tunis, Tunisia",36.81,10.18],["Dakar, Senegal",14.72,-17.47],["Accra, Ghana",5.60,-0.19],["Lagos, Nigeria",6.52,3.38],["Nairobi, Kenya",-1.29,36.82],["Addis Ababa, Ethiopia",9.03,38.75],["Johannesburg, South Africa",-26.20,28.04],["Cape Town, South Africa",-33.92,18.42]],
+    [["Sao Paulo, Brazil",-23.55,-46.63],["Rio de Janeiro, Brazil",-22.91,-43.17],["Buenos Aires, Argentina",-34.60,-58.38],["Santiago, Chile",-33.45,-70.67],["Lima, Peru",-12.05,-77.04],["Bogota, Colombia",4.71,-74.07],["Quito, Ecuador",-0.18,-78.47],["Montevideo, Uruguay",-34.90,-56.16],["Asuncion, Paraguay",-25.26,-57.58],["La Paz, Bolivia",-16.50,-68.15]],
+    [["Sydney, Australia",-33.87,151.21],["Melbourne, Australia",-37.81,144.96],["Brisbane, Australia",-27.47,153.03],["Perth, Australia",-31.95,115.86],["Adelaide, Australia",-34.93,138.60],["Auckland, New Zealand",-36.85,174.76],["Wellington, New Zealand",-41.29,174.78],["Christchurch, New Zealand",-43.53,172.64],["Suva, Fiji",-18.14,178.44],["Port Moresby, Papua New Guinea",-9.44,147.18]]
+  ]
+}
