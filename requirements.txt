@@ -1,4 +1,1 @@
-numpy
-matplotlib
-networkx
-tk
+# Bản Desktop chỉ dùng thư viện chuẩn của Python, trong đó có Tkinter.
